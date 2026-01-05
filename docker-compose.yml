@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  arrowflight:
+    build: .
+    container_name: arrowflight_test
+    ports:
+      - "8815:8815"
+    restart: unless-stopped
